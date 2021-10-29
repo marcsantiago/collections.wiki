@@ -1,0 +1,1 @@
+This application does not collect, store, or send any data. This is a simple unity build application with 0 network calls.
